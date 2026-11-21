@@ -1,0 +1,33 @@
+//------  Version  ------
+// Version: Cofee_Vending_v3.0
+//-----------------------
+
+//-----Early Development-----
+// Changelog: v0.1 Start Project, Added Class and Simple Output of Code
+// Changelog: v0.2 Learn <iomanip> for formatting outputs (Precision)
+// Changelog: v0.3 Added clearScreen Function, center Function.
+// Changelog: v0.4 Display's for Title, Menu, Cup Size, Payment.
+// Changelog: v0.5 Learn <chrono> and <thread> for Pausing the Programm
+// Changelog: v0.6 Major Improvement on Inputing and Learned <limits> 
+//                 to limit user inputs and does not crash the programm if
+//                 user inputs wrong number or letters.
+
+//-----1st Version------
+// Changelog: v1.0 Optimized, Bug Free System.
+// Changelog: v1.1 Add Progress Bar for Visual.
+// Changelog: v1.2 Fixed payment screen stacking old receipts on invalid input.
+//                 Payment screen now redraws every loop.
+// Changelog: v1.3 Added add-ons (with a "None" option and extra charge).
+//                 Payment slots changed to P1, P5, P10, P20, P50, P100.
+
+//-----2nd Version------
+// Changelog: v2.0 Rewritten using OOP (every function lives in a class).
+//                 Every Class is in a different prototype file (nameClass.h)
+// Changelog: v2.1 Added Start Interface Option, Changelog, Members, and proceed Machine
+// Changelog: v2.2 Debugged missed placed letters and Continued to debug all
+// Changelog: v2.3 Added more Option into AddOns gave its own Prices and Updated 
+//                 Prices for Coffee
+
+//-----3rd Version------
+// Changelog: v3.0 Improve the interface of the whole code to give a vibrant 
+                   visual for the user.

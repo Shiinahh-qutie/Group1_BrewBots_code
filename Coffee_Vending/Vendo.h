@@ -64,7 +64,6 @@ class Vendo{
 
             while (!orderDone) {
                 Coffee coffee = coffeeMenu.select();
-                brew(coffee);
 
                 Size size = Size::Small;
                 if (!chooseSize(coffee, size)) {
@@ -75,6 +74,7 @@ class Vendo{
                 AddOn addOn = addOnMenu.select(size);
                 Order order(coffee, size, addOn);
                 
+                brew(coffee);
                 payment.process(order);
                 Console::waitForEnter();
                 orderDone = true;

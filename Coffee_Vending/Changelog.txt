@@ -26,8 +26,11 @@
 // Changelog: v2.1 Added Start Interface Option, Changelog, Members, and proceed Machine
 // Changelog: v2.2 Debugged missed placed letters and Continued to debug all
 // Changelog: v2.3 Added more Option into AddOns gave its own Prices and Updated 
-//                 Prices for Coffee
+//                 Prices for Coffee.
 
 //-----3rd Version------
 // Changelog: v3.0 Improve the interface of the whole code to give a vibrant 
                    visual for the user.
+// Changelog: v3.1 Improved the Ordering of Coffee, instead the brewing in
+                   in the coffee menu it was moved to After selecting a Size
+                   to match the real life simulation.
